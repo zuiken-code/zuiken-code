@@ -1,4 +1,4 @@
-## 👋 Hi I'm zuiken-code!
+# 👋 Hi I'm zuiken-code!
 
 I am a high school student in Japan.
 
