@@ -2,7 +2,7 @@
 
 I am a high school student in Japan.
 
-### Github Stats
+# Github Stats
 
 ![zuiken-code's GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=zuiken-code&show_icons=true&theme=vue-dark)
 
