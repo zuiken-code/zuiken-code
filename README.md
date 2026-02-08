@@ -4,11 +4,7 @@ I am a high school student in Japan.
 
 ### Github Stats
 
-![zuiken-code's GitHub stats](https://github-readme-stats.vercel.app/api?username=zuiken-code&show_icons=true&theme=vue-dark)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=zuiken-code&layout=compact&theme=vue-dark)](https://github.com/anuraghazra/github-readme-stats)
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=zuiken-code&theme=discord)](https://github.com/ryo-ma/github-profile-trophy)
+![zuiken-code's GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=zuiken-code&show_icons=true&theme=vue-dark)
 
 # My Skill
 
